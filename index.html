@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Alejandro Barbosa Cárdenas | Ingeniería Civil</title>
+<meta name="description" content="Portafolio profesional y bitácora académica de Daniel Alejandro Barbosa Cárdenas.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap');
+:root{--navy:#071a33;--blue:#0d3558;--gold:#e7a916;--white:#fff;--bg:#f5f7fa;--text:#172033;--muted:#667085;--line:#e4e8ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:50;background:rgba(7,26,51,.96);border-bottom:1px solid rgba(255,255,255,.1)}
+.navin{height:68px;display:flex;align-items:center;justify-content:center}
+.navlinks{display:flex;gap:30px;color:#eef4fb;font-size:.9rem;font-weight:600}
+.navlinks a{transition:.2s}
+.navlinks a:hover{color:var(--gold)}
+.hero{min-height:650px;background:linear-gradient(90deg,rgba(5,22,42,.93),rgba(5,22,42,.62),rgba(5,22,42,.25)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;color:white}
+.hero-content{padding:95px 0;max-width:760px}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.86rem;margin-bottom:14px}
+h1{font-family:Montserrat,sans-serif;font-size:clamp(2.7rem,6vw,5.4rem);line-height:1.02;margin-bottom:20px}
+.hero p{font-size:1.16rem;color:#edf2f7;max-width:690px}
+.btns{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:13px 21px;border-radius:8px;background:var(--gold);color:#101828;font-weight:800}
+.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,.55);color:white}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.badge{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);padding:8px 12px;border-radius:30px;font-size:.85rem}
+section{padding:78px 0}
+.section-head{margin-bottom:34px}
+.eyebrow{color:var(--gold);font-size:.82rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-family:Montserrat,sans-serif;font-size:2.2rem;line-height:1.15;margin-top:7px}
+.lead{color:var(--muted);max-width:750px;margin-top:9px}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.photo{min-height:420px;border-radius:18px;background:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:18px 18px 0 var(--gold)}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 12px 35px rgba(16,24,40,.06)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.edu h3,.exp h3{margin:8px 0 5px;font-size:1.18rem}
+.meta{color:var(--gold);font-size:.83rem;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+.exp-section{background:var(--navy);color:white}
+.exp-section .lead{color:#cbd5e1}
+.timeline{border-left:2px solid rgba(231,169,22,.6);margin:35px 0 0 10px;padding-left:30px}
+.item{position:relative;margin-bottom:34px}
+.item:before{content:"";position:absolute;left:-39px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--gold);border:3px solid var(--navy)}
+.item p{color:#d6dee8}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:10px 14px;border-radius:999px;background:#eef4f9;color:#16466d;font-weight:700;font-size:.88rem}
+.blog-section{background:#eef3f7}
+.blog-layout{display:grid;grid-template-columns:1fr 1.55fr;gap:28px;align-items:start}
+.blog-cover{min-height:430px;border-radius:18px;background:linear-gradient(180deg,rgba(7,26,51,.15),rgba(7,26,51,.7)),url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85') center/cover;color:white;padding:30px;display:flex;flex-direction:column;justify-content:flex-end}
+.blog-cover .number{font-size:4rem;font-family:Montserrat;color:var(--gold);line-height:1}
+.blog-cover h3{font-size:1.9rem;margin-top:8px}
+.entry{background:white;border-radius:18px;border:1px solid var(--line);padding:34px;box-shadow:0 12px 35px rgba(16,24,40,.06)}
+.entry-top{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{font-size:.85rem;color:var(--muted);font-weight:700}
+.topic{color:var(--blue);font-weight:800}
+.entry h3{font-size:1.55rem;margin-top:5px}
+.entry h4{margin:22px 0 7px;color:var(--blue)}
+.entry p{color:#475467}
+.key-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+.key{padding:15px;background:#f6f8fa;border-left:4px solid var(--gold);border-radius:8px}
+.key strong{display:block;color:var(--navy)}
+.quote{margin-top:22px;padding:20px;background:var(--navy);color:white;border-radius:10px}
+.contact{background:white}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-card{text-align:center}
+.contact-card .icon{font-size:1.7rem;color:var(--gold);margin-bottom:7px}
+footer{background:#050f1e;color:#b8c3d0;text-align:center;padding:27px}
+@media(max-width:800px){
+ .navlinks{gap:12px;font-size:.75rem}
+ .hero{min-height:600px}
+ .about,.blog-layout,.grid,.contact-grid{grid-template-columns:1fr}
+ .photo{min-height:300px}
+ .key-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="navin">
+  <div class="navlinks">
+   <a href="#inicio">Inicio</a>
+   <a href="#sobre-mi">Sobre mí</a>
+   <a href="#formacion">Formación</a>
+   <a href="#experiencia">Experiencia</a>
+   <a href="#habilidades">Habilidades</a>
+   <a href="#bitacora">Bitácora</a>
+   <a href="#contacto">Contacto</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="inicio">
+ <div class="container hero-content">
+  <div class="kicker">Ingeniero civil en formación</div>
+  <h1>Daniel Alejandro<br>Barbosa Cárdenas</h1>
+  <p>Estudiante de Ingeniería Civil en la Universidad Católica de Colombia, con formación previa en Gestión Administrativa y experiencia en el sector de la construcción.</p>
+  <div class="btns">
+   <a class="btn" href="#bitacora">Ver bitácora</a>
+   <a class="btn secondary" href="#experiencia">Mi experiencia</a>
+  </div>
+  <div class="badges">
+   <span class="badge">Ingeniería Civil · 2.º semestre</span>
+   <span class="badge">Universidad Católica de Colombia</span>
+   <span class="badge">Inglés · B1</span>
+  </div>
+ </div>
+</header>
+
+<section id="sobre-mi">
+ <div class="container about">
+  <div class="photo"></div>
+  <div>
+   <div class="eyebrow">Sobre mí</div>
+   <h2>Construyendo mi perfil profesional</h2>
+   <p class="lead">Soy una persona responsable, organizada y orientada al aprendizaje continuo. Actualmente estoy fortaleciendo mi perfil con la formación en Ingeniería Civil, integrando mi experiencia administrativa con conocimientos relacionados con el sector de la construcción.</p>
+   <div class="grid" style="margin-top:24px">
+    <div class="card"><h3>Responsabilidad</h3><p>Compromiso con las tareas y objetivos asignados.</p></div>
+    <div class="card"><h3>Trabajo en equipo</h3><p>Capacidad para colaborar y aportar en diferentes entornos.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="formacion">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Formación</div><h2>Preparación académica</h2><p class="lead">Una trayectoria que combina gestión administrativa, idiomas e Ingeniería Civil.</p></div>
+  <div class="grid">
+   <div class="card edu"><div class="meta">Actualmente · 2.º semestre</div><h3>Ingeniería Civil</h3><p>Universidad Católica de Colombia</p></div>
+   <div class="card edu"><div class="meta">Formación profesional</div><h3>Tecnólogo en Gestión Administrativa</h3><p>SENA · Centro de Gestión Administrativa</p></div>
+   <div class="card edu"><div class="meta">Formación previa</div><h3>Técnico Laboral en Asistencia Administrativa</h3><p>Formación orientada a procesos administrativos y servicio al cliente.</p></div>
+   <div class="card edu"><div class="meta">Idiomas</div><h3>Inglés · Academia Smart</h3><p>Tres módulos cursados: A1, A2 y B1.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="experiencia" class="exp-section">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Experiencia laboral</div><h2>Experiencia en administración y construcción</h2><p class="lead">Resumen de las experiencias más relevantes de mi trayectoria.</p></div>
+  <div class="timeline">
+   <div class="item"><div class="meta">Actualmente</div><h3>RYL CONSTRUCCIONES B SAS</h3><p><strong>Gestor Administrativo – Auxiliar Contable.</strong> Experiencia en facturación electrónica, cuentas de cobro, nómina, inventarios, procesos contables y gestión documental.</p></div>
+   <div class="item"><div class="meta">2019 – 2024</div><h3>Universidad Sergio Arboleda</h3><p>Experiencia en cargos administrativos dentro de la Escuela de Postgrados, con gestión de información, contratos, facturación, Excel, SAP, atención al cliente y seguimiento de procesos.</p></div>
+   <div class="item"><div class="meta">2018 – 2019</div><h3>RYL CONSTRUCCIONES B SAS</h3><p><strong>Gestor Administrativo – Auxiliar Contable.</strong> Apoyo administrativo y contable, facturación, control de cuentas, nómina e inventarios de materiales de obra.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="habilidades">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Competencias</div><h2>Habilidades y herramientas</h2></div>
+  <div class="skills">
+   <span class="skill">Excel</span><span class="skill">Word</span><span class="skill">PowerPoint</span>
+   <span class="skill">SAP</span><span class="skill">SIGO</span><span class="skill">CRM</span>
+   <span class="skill">Outlook</span><span class="skill">Gestión documental</span>
+   <span class="skill">Procesos administrativos</span><span class="skill">Servicio al cliente</span>
+   <span class="skill">Trabajo en equipo</span><span class="skill">Organización</span>
+  </div>
+ </div>
+</section>
+
+<section id="bitacora" class="blog-section">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Bitácora académica</div><h2>Registro de aprendizaje</h2><p class="lead">Espacio destinado a registrar los temas vistos en clase de Principios de Saneamiento Ambiental.</p></div>
+  <div class="blog-layout">
+   <div class="blog-cover">
+    <div class="number">01</div>
+    <div class="meta" style="color:var(--gold)">Miércoles · 5 de agosto de 2026</div>
+    <h3>Conceptos de Ecología</h3>
+    <p style="margin-top:8px;color:#edf2f7">Fundamentos de ecología necesarios para el saneamiento básico.</p>
+   </div>
+   <article class="entry">
+    <div class="entry-top">
+     <div><div class="topic">TEMA 1</div><h3>Conceptos de Ecología</h3></div>
+     <div class="date">05/08/2026</div>
+    </div>
+    <p>La ecología estudia cómo los organismos interactúan entre sí y con su entorno natural. Comprender estas relaciones permite analizar el funcionamiento de los ecosistemas y apoyar una gestión ambiental adecuada.</p>
+    <h4>¿Qué es un ecosistema?</h4>
+    <p>Es una comunidad de organismos que interactúan entre sí y con su entorno dentro de un espacio físico definido. En él se relacionan componentes vivos y no vivos.</p>
+    <h4>Conceptos principales vistos</h4>
+    <div class="key-grid">
+     <div class="key"><strong>Factores bióticos</strong>Seres vivos del ecosistema: plantas, animales y microorganismos.</div>
+     <div class="key"><strong>Factores abióticos</strong>Elementos no vivos como clima, suelo, agua, temperatura y luz.</div>
+     <div class="key"><strong>Niveles de organización</strong>Organismo, población, comunidad, ecosistema y biosfera.</div>
+     <div class="key"><strong>Flujo de energía</strong>La energía comienza en los productores y se transfiere mediante las cadenas alimenticias.</div>
+     <div class="key"><strong>Adaptación</strong>Características que dan ventaja a un organismo para vivir y reproducirse en un ambiente.</div>
+     <div class="key"><strong>Biodiversidad</strong>La diversidad biológica es fundamental para la estabilidad y resiliencia de los ecosistemas.</div>
+    </div>
+    <h4>Relaciones entre los seres vivos</h4>
+    <p>Se revisaron relaciones como cooperación, competencia, comensalismo, depredación, mutualismo, parasitismo y simbiosis, entendiendo cómo estas interacciones influyen en las poblaciones y los ecosistemas.</p>
+    <h4>Ecología y saneamiento</h4>
+    <p>El saneamiento ambiental integra aspectos técnicos, sociales, legales y administrativos para proteger el ambiente y la salud humana. La ecología aporta principios para comprender la interacción entre las actividades humanas y los ecosistemas.</p>
+    <div class="quote"><strong>Idea principal:</strong> comprender las interacciones de los ecosistemas y la biodiversidad es fundamental para una gestión ambiental responsable y para la protección del entorno.</div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="contacto" class="contact">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Contacto</div><h2>Daniel Alejandro Barbosa Cárdenas</h2></div>
+  <div class="contact-grid">
+   <div class="card contact-card"><div class="icon">📍</div><h3>Bogotá D.C.</h3><p>Colombia</p></div>
+   <div class="card contact-card"><div class="icon">✉</div><h3>Correo</h3><p><a href="mailto:danielbarbosacardenas19@gmail.com">danielbarbosacardenas19@gmail.com</a></p></div>
+   <div class="card contact-card"><div class="icon">☎</div><h3>Teléfono</h3><p><a href="tel:+573195105777">319 510 5777</a></p></div>
+  </div>
+ </div>
+</section>
+
+<footer>© 2026 Daniel Alejandro Barbosa Cárdenas · Portafolio de Ingeniería Civil · Bitácora académica</footer>
+</body>
+</html>
